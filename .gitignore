@@ -1,0 +1,46 @@
+# IDEs and editors
+# IntelliJ IDEA
+.idea/
+*.iml
+*.ipr
+*.iws
+out/
+
+# Eclipse
+.classpath
+.project
+.settings/
+
+# VsCode
+.vscode/
+*.code-workspace
+
+# Build artifacts and dependencies
+target/
+build/
+*.class
+*.ear
+*.war
+*.jar
+
+# Environment
+.env
+.env.*
+!.env.example
+
+# Operating systems files
+# macOs
+.DS_Store
+.AppleDouble
+._*
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Thumbs.db:encryptable
+desktop.ini
+$RECYCLE.BIN/
+
+#  Linux
+*~
+.directory

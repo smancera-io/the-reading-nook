@@ -1,0 +1,14 @@
+# General rules
+* text=auto eol=lf
+
+# Specific rules
+# Binary files
+*.pdf binary
+*.jpg binary
+*.jpeg binary
+*.png binary
+*.jar binary
+
+# Keep crlf for Windows files
+*.bat eol=crlf
+*.cmd eol=crlf
